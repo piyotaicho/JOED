@@ -42,13 +42,12 @@
 
 # 日本産科婦人科内視鏡・ロボティクス学会
 # 症例/合併症登録システム
-# JOE-D 5 version 2.0 取扱説明書
+# JOE-D 5 version 2.2 取扱説明書
 
 </div>
 
 <div style="position: fixed; right: 3cm; top: 30cm;">
-© 2025 P4mohnet - document v4.0 - 2025-12-12<br/>
-© 2026 P4mohnet - document v4.1 - 2026-01-08<br/>
+© 2026 P4mohnet - document v4.2 - 2026-11-26<br/>
 </div>
 
 <div style="page-break-after: always"></div>
@@ -74,7 +73,7 @@ USBメモリなどにアプリケーションをインストールしても他�
 
 【MacOS】
 > MacOS11.15(BigSur)以上が動作しているmac。
->インストールにはディスクに500MBytes以上の空き容量が必要。
+> インストールにはディスクに500MBytes以上の空き容量が必要。
 >
 > MacOSのバージョンによっては一部のキーボードショートカットがOS標準の機能と衝突するため使用出来ません。
 
